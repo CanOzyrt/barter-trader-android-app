@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">barter_trader</string>
+    <string name="firebaseURL">https://onlinebartertrade-default-rtdb.firebaseio.com/</string>
+    <string name="provider_goods_database_reference">goods</string>
+    <string name="goods_categories_database_reference">goodsCategories</string>
+    <string name="switch_to_receiver">Switch Roles</string>
+    <string name="log_out">Log out</string>
+    <string name="login_failed">Login failed.</string>
+    <string name="selected_good_details">Selected Good Details</string>
+    <string name="submit_offer">Submit Offer</string>
+
+    <string-array name="spinner_items">
+        <item>Item 1</item>
+        <item>Item 2</item>
+        <item>Item 3</item>
+        <item>Item 4</item>
+        <item>Item 5</item>
+    </string-array>
+
+    <string name="title_activity_maps">MapsActivity</string>
+    <string name="title_activity_list_goods_map">ListGoodsMapActivity</string>
+    <string name="title_activity_search_goods">SearchGoodsActivity</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="back">Back</string>
+
+</resources>

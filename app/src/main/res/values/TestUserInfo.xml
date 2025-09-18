@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <!-- User 1 -->
+    <string-array name="user1_info">
+        <item>TestUser1</item> <!-- Name -->
+        <item>test123@dal.ca</item> <!-- Email -->
+        <item>abc123*</item> <!-- Password -->
+    </string-array>
+
+    <!-- User 2 -->
+    <string-array name="user2_info">
+        <item>TestUser2</item> <!-- Name -->
+        <item>test456@dal.ca</item> <!-- Email -->
+        <item>abc456*</item> <!-- Password -->
+    </string-array>
+
+    <!-- User 3 -->
+    <string-array name="user3_info">
+        <item>TestUser3</item> <!-- Name -->
+        <item>test789@dal.ca</item> <!-- Email -->
+        <item>abc789*</item> <!-- Password -->
+    </string-array>
+</resources>

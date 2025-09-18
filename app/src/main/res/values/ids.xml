@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="submitRatingButton" type="id" />
+<!--    <item name="providerRatingTextView" type="id" />-->
+    <item name="inputRating" type="id" />
+    <item name="ratingEditText" type="id" />
+</resources>
