@@ -1,145 +1,84 @@
-# CSCI3130 F23 Group16 - Barter Trader App
+# Barter Trader Android App
+- A community-driven mobile application that enables people in the same local area
+  to exchange used goods without using money.
+- Designed and developed a feature-rich Android application for peer-to-peer barter trading including user authentication,
+  role-based access, exchange history tracking, and preference-based item listings.
 
-* *Date Created*: 10 Oct 2023  
-* *Git URL*: <https://git.cs.dal.ca/prof3130/csci3130-f23-group16>
+* *Date Created*: 10 Sep 2023 - 20 Dec 2023 
 
 ## Authors
+* Can Ozyurt - can894296@dal.ca
 * Etienne Lafond - etienne.lafond@dal.ca
 * Sam Finton - sam.finton@dal.ca
-* Name - email@dal.ca
-* Name - email@dal.ca
-* Name - email@dal.ca
 
-## Table of Content
-- *[Getting Started](#gettingStarted)*
-  - *[Prerequisites](#prerequisites)*
-  - *[Installing](#installing)*
-- *[Deployment](#deployment)*
-- *[Sources Used](#sourcesUsed)*
-- *[Coding standards & Development Best Practices](#codingStandardsDevelopmentBestPractices)*
-  - *[User Story Branch](#userStoryBranch)*
-  - *[Documentation](#documentation)*
-- *[Additional Documentation](#additionalDocumentation)*
-  - *[Firebase Auth](#firebaseAuth)*
-  - *[Firebase Realtime Database](#firebaseRealtimeDatabase)*
+✨ Features
+🔍 Detects local area dynamically (location-based exchanges).
+🛍️ Categorization of goods (toys, clothes, electronics, furniture, etc.).
+👥 Two distinct roles: Provider (offers goods) and Receiver (requests goods).
+📦 Add goods with description, availability, and exchange preferences.
+🔎 Search for goods by category, location, and availability.
+🔔 Real-time notifications when preferred goods are available.
+💬 Built-in chat/messaging for negotiations.
+📊 Non-monetary valuation system showing the “worth” of exchanged goods.
+⭐ User rating & reputation system.
 
-## Getting Started <a name="gettingStarted"></a>
-### Prerequisites <a name="prerequisites"></a>
-```
-Required tools for this project:
-- Android Studio
-- Gitlab
-- Firebase
-- gitbash
-```
+🛠 Tech Stack
+- Frontend / App: Android Studio, Kotlin/Java
+- Backend & Auth: Firebase, FirebaseUI
+- Testing: JUnit, Espresso
+- Build: Gradle
+- Collaboration: GitLab CI/CD, Agile iterations, Microsoft Teams
 
-See the following section for detailed step-by-step instructions on how
-to install this software / libraries / plug-ins
+🚀 Getting Started
+1️⃣ Prerequisites
+- Android Studio Arctic Fox+
+- JDK 11+
+- Firebase project (configured in google-services.json)
 
-### Installing <a name="installing"></a>
-How to clone the project to your local environment:
-1. Ensure that you have Android Studio installed on your computer.
-2. Ensure that you have access to both Gitlab and Firebase.
-3. Clone the Dev branch:
-   - Login to Gilab.
-   - Select the project (CSCI 3130 / CSCI 3130 F23 Group16).
-   - Clock on "Clone" on the right side of the screen.
-   - Copy the URL under "Clone with HTTPS".
-   - Open gitbash or any terminal on your computer and navigate to the
-     desired folder.
-   - Enter the following commands:
-```
-git clone [URL you just copied]
-```
-4. Move to the project folder. You should see the current branch name
-   (dev) next to the name.
-5. Create a new branch. You branch name should be the name of your user
-   story (ex. US1_User_Registration).
-```
-git branch [branch name]
-git checkout [branch name]
-```
-6. Make an initial commit and push your new branch. Include a
-   descriptive message (ex. Initial commit for branch X).
-```
-git add .
-git commit -m "Your message"
-git push -u --origin [new branch]
-```
-7. Verify that there was no error and that your new branch is visible on
-   Gitlab.
+2️⃣ Installation
+# Clone repository
+git clone https://github.com/CanOzyrt/barter-trader-android-app.git
+cd barter-trader-android-app
+# Open in Android Studio and sync Gradle
 
-## Deployment <a name="deployment"></a>
+3️⃣ Run
+Connect an Android device or start an emulator.
+Press Run ▶️ in Android Studio.
 
-CI/CD instructions here.
-
-## Sources Used <a name="sourcesUsed"></a>
-
-If in completing your lab / assignment / project you used any
-interpretation of someone else's code, then provide a list of where the
-code was implement, how it was implemented, why it was implemented, and
-how it was modified. See the sections below for more details.
-
-### File Name
-
-*Lines ## - ##*
-
-```
-Copy and paste your code on lines mentioned 
-
-```
-
-The code above was created by adapting the code in [NAME](link) as shown
-below:
-
-```
-Copy and paste the snippet of code you are referencing
-
-```
-
-- <!---How---> The code in [NAME](link) was implemented by...
-- <!---Why---> [NAME](link)'s Code was used because...
-- <!---How---> [NAME](link)'s Code was modified by...
-
-*Repeat as needed*
-
-## Coding standards and Development Best Practices <a name="codingStandardsDevelopmentBestPractices"></a>
-### User Story Branch <a name="userStoryBranch"></a>
-
-Each user story should have its own branch. The branch name should be
-the user story name.
-
-### Documentation <a name="documentation"></a>
-
-**Self-documenting code:** Your code should
-be self-documenting which means it should be easy to understand without
-the need for documentation. This includes descriptive variable names and
-simple code.
-
-**JavaDoc:** Each method should have a JavaDoc comment above it which
-includes:
-- The name of the method
-- List of parameters
-- Output(s)
-- Description of the method
-
-**Comments:** Comments should be added to help other people understand
-the different sections of the code (if required) and more complicated
-portions of code. Comments should be place above the code block it
-explains with the exception of very short comment for specific
-single-line code.
-
-**README.md file:** Any additional documentation that requires more
-details should be added to the
-*[Additional Documentation](#additionalDocumentation)* section of this
-README.md file.
-
-## Additional Documentation <a name="additionalDocumentation"></a>
-### Firebase Auth <a name="firebaseAuth"></a>
+📂 Project Structure
+barter-trader-android-app/
+ ├── README.md                 # Project documentation
+ ├── build.gradle              # Top-level Gradle build script
+ ├── gradle.properties         # Gradle configuration
+ ├── gradlew / gradlew.bat     # Gradle wrapper scripts
+ ├── local.defaults.properties # Local config defaults
+ ├── settings.gradle           # Gradle settings
+ ├── gradle/                   # Gradle wrapper files
+ │
+ └── app/                      # Android application module
+     ├── build.gradle          # App-level Gradle build script
+     ├── google-services.json  # Firebase configuration
+     ├── proguard-rules.pro    # ProGuard rules
+     └── src/
+         ├── main/
+         │   ├── AndroidManifest.xml
+         │   ├── java/com/...  # App logic (Activities, ViewModels, Services)
+         │   │   └── examples: LoginActivity, ChatActivity, MapsActivity
+         │   └── res/          # Android resources
+         │       ├── layout/   # XML layouts (UI screens & items)
+         │       ├── drawable/ # Custom icons & shapes
+         │       ├── values/   # Strings, colors, themes
+         │       ├── menu/     # App menus
+         │       └── xml/      # Config files (backup rules, etc.)
+         │
+         ├── test/             # Unit tests (JUnit)
+         └── androidTest/      # Instrumented tests (Espresso)
 
 
-### Firebase Realtime Database <a name="firebaseRealtimeDatabase"></a>
-
-
-
-
+📅 Development Process
+- Agile methodology with 3 iterations.
+Each iteration includes:
+📝 User stories
+🗂 Iteration planning
+✅ Acceptance tests
+🔄 Retrospective
